@@ -1,0 +1,164 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+:root {
+    --cream: #ffefdf;
+    --maroon: #6c2d2c;
+    --terracotta: #9f4636;
+    --charcoal: #333333;
+    --white: #ffffff;
+}
+
+body {
+    background: var(--cream);
+    font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+}
+
+main {
+    color: var(--charcoal);
+    margin: 0 auto;
+    max-width: 1080px;
+    padding: 32px 32px 64px;
+}
+
+h1 {
+    color: var(--maroon);
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 42px;
+    text-align: center;
+}
+
+h2 {
+    color: var(--maroon);
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 36px;
+    padding: 8px 0;
+    text-align: left;
+}
+
+.content {
+    padding: 8px 16px 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.yoga-tours_header {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: 40px 0 8px;
+}
+
+.yoga-tours_subtitle {
+    font-size: 16px;
+    color: var(--terracotta);
+    text-align: center;
+    font-style: italic;
+}
+
+.yoga_tours-image-container-label {
+    font-size: 20px;
+}
+
+.yoga-tours_main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.yoga-tours_main .yoga_tours-image-container {
+    text-align: center;
+    margin: 8px 0;
+}
+
+.yoga-tours_main .yoga_tours-image-container img {
+    border-radius: 24px;
+    max-width: 100%;
+    height: auto;
+}
+
+.yoga-tour_text-common {
+    color: var(--charcoal);
+    font-size: 20px;
+    text-align: left;
+}
+
+.yoga-tours_main ul {
+    list-style-type: "\27A4   ";
+    padding-left: 30px;
+}
+
+.yoga-tours_main ul li:not(:last-child) {
+    padding-bottom: 8px;
+}
+
+.yoga-tours_program {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.yoga-tours_program caption {
+    text-align: left;
+    font-weight: 600;
+    font-size: 20px;
+    padding-bottom: 16px;
+}
+
+.yoga-tours_program .yoga-tours_program-headers {
+    z-index: 1000;
+    border-radius: 8px;
+}
+
+.yoga-tours_program th {
+    background: var(--maroon);
+    color: var(--white);
+    font-weight: 600;
+}
+
+.yoga-tours_program th,
+.yoga-tours_program td {
+    padding: 14px 16px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid transparent;
+}
+
+.yoga-tours_program td {
+    background: var(--white);
+    border-bottom: 1px solid var(--cream);
+}
+
+.yoga-tours_program th {
+    font-weight: 600;
+}
+
+.yoga-tours_program tbody tr:hover td {
+    background: var(--terracotta);
+    color: var(--white);
+}
+
+.br-lt-16 {
+    border-top-left-radius: 16px;
+}
+
+.br-rt-16 {
+    border-top-right-radius: 16px;
+}
+
+.br-lb-16 {
+    border-bottom-left-radius: 16px;
+}
+
+.br-rb-16 {
+    border-bottom-right-radius: 16px;
+}
